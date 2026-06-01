@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#4A90E2"
+    android:padding="12dp">
+
+    <TextView
+        android:id="@+id/title_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:text="Counter Widget"
+        android:textColor="#FFFFFF"
+        android:textSize="12sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/text_id"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_above="@+id/increment_button"
+        android:layout_centerInParent="true"
+        android:gravity="center"
+        android:padding="16dp"
+        android:text="Count = 0"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:background="#30FFFFFF" />
+
+    <Button
+        android:id="@+id/increment_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:text="+ Increment"
+        android:textColor="#4A90E2"
+        android:background="@android:color/white"
+        android:padding="12dp"
+        android:textSize="14sp"
+        android:textStyle="bold" />
+
+</RelativeLayout>
+<!--<?xml version="1.0" encoding="utf-8"?>-->
+<!--<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"-->
+<!--    android:layout_width="match_parent"-->
+<!--    android:layout_height="match_parent"-->
+<!--    android:background="@drawable/card_background"-->
+<!--    android:padding="12dp">-->
+
+<!--    &lt;!&ndash; Title Bar &ndash;&gt;-->
+<!--    <TextView-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_alignParentTop="true"-->
+<!--        android:text="📱 WIDGET"-->
+<!--        android:textColor="#FFFFFF"-->
+<!--        android:textSize="11sp"-->
+<!--        android:textStyle="bold"-->
+<!--        android:letterSpacing="0.1" />-->
+
+<!--    &lt;!&ndash; Main Content with Rounded Card &ndash;&gt;-->
+<!--    <TextView-->
+<!--        android:id="@+id/text_id"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_centerInParent="true"-->
+<!--        android:gravity="center"-->
+<!--        android:padding="24dp"-->
+<!--        android:text="@string/appwidget_text"-->
+<!--        android:textColor="#FFFFFF"-->
+<!--        android:textSize="20sp"-->
+<!--        android:textStyle="bold"-->
+<!--        android:background="@drawable/rounded_background" />-->
+
+<!--    &lt;!&ndash; Version &ndash;&gt;-->
+<!--    <TextView-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_alignParentBottom="true"-->
+<!--        android:layout_alignParentEnd="true"-->
+<!--        android:text="⚡ v1.0"-->
+<!--        android:textColor="#CCFFFFFF"-->
+<!--        android:textSize="9sp" />-->
+
+<!--</RelativeLayout>-->
+<!--<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"-->
+<!--    style="@style/Widget.Android.AppWidget.Container"-->
+<!--    android:layout_width="match_parent"-->
+<!--    android:layout_height="match_parent"-->
+<!--    android:theme="@style/Theme.Android.AppWidgetContainer">-->
+
+<!--    <TextView-->
+<!--        android:id="@+id/text_id"-->
+<!--        style="@style/Widget.Android.AppWidget.InnerView"-->
+<!--        android:layout_width="219dp"-->
+<!--        android:layout_height="122dp"-->
+<!--        android:layout_centerInParent="true"-->
+<!--        android:layout_marginStart="8dp"-->
+<!--        android:layout_marginLeft="8dp"-->
+<!--        android:layout_marginTop="8dp"-->
+<!--        android:layout_marginEnd="8dp"-->
+<!--        android:layout_marginRight="8dp"-->
+<!--        android:layout_marginBottom="8dp"-->
+<!--        android:contentDescription="@string/appwidget_text"-->
+<!--        android:text="@string/appwidget_text"-->
+<!--        android:textSize="24sp"-->
+<!--        android:textStyle="bold|italic" />-->
+<!--</RelativeLayout>-->

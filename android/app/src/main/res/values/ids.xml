@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="text_id" type="id" />
+    <item name="timestamp_text" type="id" />
+    <item name="header_text" type="id" />
+    <item name="info_text" type="id" />
+</resources>
