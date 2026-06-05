@@ -1,6 +1,8 @@
 # home_screen_widget_demo
 
-A new Flutter project.
+## 📸 Screenshots
+
+![Home Screen](assets/screenshots/flutter_home_screen_widget.png)
 
 ## Getting Started
 
